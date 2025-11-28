@@ -57,7 +57,7 @@ const Update = () => {
             
             {/* 수정 횟수 표시 */}
             <Alert variant="info" className="text-center">
-                📝 현재까지 <strong>{countRef.current}</strong>번 수정되었습니다.
+                현재까지 <strong>{countRef.current}</strong>번 수정되었습니다.
             </Alert>
 
             <div className="p-4 border rounded bg-light">
